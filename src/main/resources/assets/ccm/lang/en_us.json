@@ -1,0 +1,13 @@
+{
+  "itemGroup.ccm": "Example Mod Tab",
+  "block.ccm.example_block": "Example Block",
+  "item.ccm.example_item": "Example Item",
+
+  "ccm.configuration.title": "coffeechatmc Configs",
+  "ccm.configuration.section.ccm.common.toml": "coffeechatmc Configs",
+  "ccm.configuration.section.ccm.common.toml.title": "coffeechatmc Configs",
+  "ccm.configuration.items": "Item List",
+  "ccm.configuration.logDirtBlock": "Log Dirt Block",
+  "ccm.configuration.magicNumberIntroduction": "Magic Number Text",
+  "ccm.configuration.magicNumber": "Magic Number"
+}
